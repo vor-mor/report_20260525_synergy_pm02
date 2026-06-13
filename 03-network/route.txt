@@ -1,0 +1,2 @@
+default via 192.168.1.1 dev enp0s17 proto static 
+192.168.1.0/24 dev enp0s17 proto kernel scope link src 192.168.1.134 

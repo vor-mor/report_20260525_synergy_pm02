@@ -1,0 +1,189 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1 166476 12056 ?        Ss   Jun04   0:30 /lib/systemd/systemd --system --deserialize 42
+root           2  0.0  0.0      0     0 ?        S    Jun04   0:02 [kthreadd]
+root           3  0.0  0.0      0     0 ?        I<   Jun04   0:00 [rcu_gp]
+root           4  0.0  0.0      0     0 ?        I<   Jun04   0:00 [rcu_par_gp]
+root           5  0.0  0.0      0     0 ?        I<   Jun04   0:00 [slub_flushwq]
+root           6  0.0  0.0      0     0 ?        I<   Jun04   0:00 [netns]
+root           8  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kworker/0:0H-events_highpri]
+root          10  0.0  0.0      0     0 ?        I<   Jun04   0:00 [mm_percpu_wq]
+root          11  0.0  0.0      0     0 ?        S    Jun04   0:00 [rcu_tasks_rude_]
+root          12  0.0  0.0      0     0 ?        S    Jun04   0:00 [rcu_tasks_trace]
+root          13  0.0  0.0      0     0 ?        S    Jun04   0:01 [ksoftirqd/0]
+root          14  0.0  0.0      0     0 ?        I    Jun04   3:39 [rcu_sched]
+root          15  0.0  0.0      0     0 ?        S    Jun04   0:14 [migration/0]
+root          16  0.0  0.0      0     0 ?        S    Jun04   0:00 [idle_inject/0]
+root          18  0.0  0.0      0     0 ?        S    Jun04   0:00 [cpuhp/0]
+root          19  0.0  0.0      0     0 ?        S    Jun04   0:00 [cpuhp/1]
+root          20  0.0  0.0      0     0 ?        S    Jun04   0:00 [idle_inject/1]
+root          21  0.0  0.0      0     0 ?        S    Jun04   0:14 [migration/1]
+root          22  0.0  0.0      0     0 ?        S    Jun04   0:11 [ksoftirqd/1]
+root          24  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kworker/1:0H-events_highpri]
+root          25  0.0  0.0      0     0 ?        S    Jun04   0:00 [cpuhp/2]
+root          26  0.0  0.0      0     0 ?        S    Jun04   0:00 [idle_inject/2]
+root          27  0.0  0.0      0     0 ?        S    Jun04   0:14 [migration/2]
+root          28  0.0  0.0      0     0 ?        S    Jun04   0:01 [ksoftirqd/2]
+root          30  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kworker/2:0H-kblockd]
+root          31  0.0  0.0      0     0 ?        S    Jun04   0:00 [cpuhp/3]
+root          32  0.0  0.0      0     0 ?        S    Jun04   0:00 [idle_inject/3]
+root          33  0.0  0.0      0     0 ?        S    Jun04   0:14 [migration/3]
+root          34  0.0  0.0      0     0 ?        S    Jun04   0:05 [ksoftirqd/3]
+root          36  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kworker/3:0H-events_highpri]
+root          37  0.0  0.0      0     0 ?        S    Jun04   0:00 [cpuhp/4]
+root          38  0.0  0.0      0     0 ?        S    Jun04   0:00 [idle_inject/4]
+root          39  0.0  0.0      0     0 ?        S    Jun04   0:11 [migration/4]
+root          40  0.0  0.0      0     0 ?        S    Jun04   0:03 [ksoftirqd/4]
+root          42  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kworker/4:0H-events_highpri]
+root          43  0.0  0.0      0     0 ?        S    Jun04   0:00 [cpuhp/5]
+root          44  0.0  0.0      0     0 ?        S    Jun04   0:00 [idle_inject/5]
+root          45  0.0  0.0      0     0 ?        S    Jun04   0:14 [migration/5]
+root          46  0.0  0.0      0     0 ?        S    Jun04   0:00 [ksoftirqd/5]
+root          48  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kworker/5:0H-events_highpri]
+root          49  0.0  0.0      0     0 ?        S    Jun04   0:00 [cpuhp/6]
+root          50  0.0  0.0      0     0 ?        S    Jun04   0:00 [idle_inject/6]
+root          51  0.0  0.0      0     0 ?        S    Jun04   0:14 [migration/6]
+root          52  0.0  0.0      0     0 ?        S    Jun04   0:00 [ksoftirqd/6]
+root          54  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kworker/6:0H-events_highpri]
+root          55  0.0  0.0      0     0 ?        S    Jun04   0:00 [cpuhp/7]
+root          56  0.0  0.0      0     0 ?        S    Jun04   0:00 [idle_inject/7]
+root          57  0.0  0.0      0     0 ?        S    Jun04   0:15 [migration/7]
+root          58  0.0  0.0      0     0 ?        S    Jun04   0:47 [ksoftirqd/7]
+root          60  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kworker/7:0H-events_highpri]
+root          61  0.0  0.0      0     0 ?        S    Jun04   0:00 [kdevtmpfs]
+root          62  0.0  0.0      0     0 ?        I<   Jun04   0:00 [inet_frag_wq]
+root          63  0.0  0.0      0     0 ?        S    Jun04   0:00 [kauditd]
+root          64  0.0  0.0      0     0 ?        S    Jun04   0:00 [khungtaskd]
+root          65  0.0  0.0      0     0 ?        S    Jun04   0:00 [oom_reaper]
+root          66  0.0  0.0      0     0 ?        I<   Jun04   0:00 [writeback]
+root          67  0.0  0.0      0     0 ?        S    Jun04   0:39 [kcompactd0]
+root          68  0.0  0.0      0     0 ?        SN   Jun04   0:00 [ksmd]
+root          69  0.0  0.0      0     0 ?        SN   Jun04   0:00 [khugepaged]
+root         121  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kintegrityd]
+root         122  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kblockd]
+root         123  0.0  0.0      0     0 ?        I<   Jun04   0:00 [blkcg_punt_bio]
+root         124  0.0  0.0      0     0 ?        I<   Jun04   0:00 [tpm_dev_wq]
+root         125  0.0  0.0      0     0 ?        I<   Jun04   0:00 [ata_sff]
+root         126  0.0  0.0      0     0 ?        I<   Jun04   0:00 [md]
+root         127  0.0  0.0      0     0 ?        I<   Jun04   0:00 [edac-poller]
+root         128  0.0  0.0      0     0 ?        I<   Jun04   0:00 [devfreq_wq]
+root         129  0.0  0.0      0     0 ?        S    Jun04   0:00 [watchdogd]
+root         131  0.0  0.0      0     0 ?        I<   Jun04   0:04 [kworker/0:1H-kblockd]
+root         133  0.0  0.0      0     0 ?        S    Jun04   0:00 [kswapd0]
+root         134  0.0  0.0      0     0 ?        S    Jun04   0:00 [ecryptfs-kthrea]
+root         136  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kthrotld]
+root         138  0.0  0.0      0     0 ?        I<   Jun04   0:00 [acpi_thermal_pm]
+root         139  0.0  0.0      0     0 ?        S    Jun04   0:00 [scsi_eh_0]
+root         140  0.0  0.0      0     0 ?        I<   Jun04   0:00 [scsi_tmf_0]
+root         141  0.0  0.0      0     0 ?        S    Jun04   0:00 [scsi_eh_1]
+root         142  0.0  0.0      0     0 ?        I<   Jun04   0:00 [scsi_tmf_1]
+root         144  0.0  0.0      0     0 ?        I<   Jun04   0:00 [vfio-irqfd-clea]
+root         147  0.0  0.0      0     0 ?        I<   Jun04   0:03 [kworker/2:1H-kblockd]
+root         148  0.0  0.0      0     0 ?        I<   Jun04   0:00 [mld]
+root         149  0.0  0.0      0     0 ?        I<   Jun04   0:06 [kworker/3:1H-kblockd]
+root         150  0.0  0.0      0     0 ?        I<   Jun04   0:00 [ipv6_addrconf]
+root         161  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kstrp]
+root         164  0.0  0.0      0     0 ?        I<   Jun04   0:00 [zswap-shrink]
+root         165  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kworker/u17:0]
+root         170  0.0  0.0      0     0 ?        I<   Jun04   0:00 [charger_manager]
+root         194  0.0  0.0      0     0 ?        I<   Jun04   0:03 [kworker/4:1H-kblockd]
+root         218  0.0  0.0      0     0 ?        I<   Jun04   0:00 [cryptd]
+root         226  0.0  0.0      0     0 ?        I<   Jun04   0:01 [kworker/7:1H-kblockd]
+root         233  0.0  0.0      0     0 ?        I<   Jun04   0:05 [kworker/1:1H-kblockd]
+root         241  0.0  0.0      0     0 ?        S    Jun04   0:00 [scsi_eh_2]
+root         242  0.0  0.0      0     0 ?        I<   Jun04   0:00 [scsi_tmf_2]
+root         245  0.0  0.0      0     0 ?        I<   Jun04   0:02 [kworker/6:1H-kblockd]
+root         247  0.0  0.0      0     0 ?        I<   Jun04   0:02 [kworker/5:1H-kblockd]
+root         284  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kdmflush]
+root         289  0.0  0.0      0     0 ?        I<   Jun04   0:00 [ttm_swap]
+root         290  0.0  0.0      0     0 ?        S    Jun04   0:04 [irq/18-vmwgfx]
+root         291  0.0  0.0      0     0 ?        S    Jun04   0:00 [card0-crtc0]
+root         292  0.0  0.0      0     0 ?        S    Jun04   0:00 [card0-crtc1]
+root         293  0.0  0.0      0     0 ?        S    Jun04   0:00 [card0-crtc2]
+root         294  0.0  0.0      0     0 ?        S    Jun04   0:00 [card0-crtc3]
+root         295  0.0  0.0      0     0 ?        S    Jun04   0:00 [card0-crtc4]
+root         296  0.0  0.0      0     0 ?        S    Jun04   0:00 [card0-crtc5]
+root         297  0.0  0.0      0     0 ?        S    Jun04   0:00 [card0-crtc6]
+root         298  0.0  0.0      0     0 ?        S    Jun04   0:00 [card0-crtc7]
+root         326  0.0  0.0      0     0 ?        I<   Jun04   0:00 [raid5wq]
+root         376  0.0  0.0      0     0 ?        S    Jun04   0:05 [jbd2/dm-0-8]
+root         377  0.0  0.0      0     0 ?        I<   Jun04   0:00 [ext4-rsv-conver]
+root         487  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kaluad]
+root         488  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kmpath_rdacd]
+root         491  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kmpathd]
+root         492  0.0  0.0      0     0 ?        I<   Jun04   0:00 [kmpath_handlerd]
+root         659  0.0  0.0      0     0 ?        S    Jun04   0:00 [jbd2/sda2-8]
+root         660  0.0  0.0      0     0 ?        I<   Jun04   0:00 [ext4-rsv-conver]
+root         800  0.0  0.0   6900  3036 ?        Ss   Jun04   0:02 /usr/sbin/cron -f -P
+message+     801  0.0  0.0   9080  5376 ?        Ss   Jun04   0:05 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         809  0.0  0.2  32732 19444 ?        Ss   Jun04   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+node_ex+     811  0.0  0.1 1240032 13640 ?       Ssl  Jun04   0:04 /usr/local/bin/node_exporter --collector.systemd --collector.processes --web.listen-address=:9100
+root         817  0.0  0.4 1696940 40324 ?       Ssl  Jun04   1:58 /usr/lib/snapd/snapd
+root         820  0.0  0.0  23704  7536 ?        Ss   Jun04   0:04 /lib/systemd/systemd-logind
+root         835  0.0  0.0   6180  1164 tty1     Ss+  Jun04   0:00 /sbin/agetty -o -p -- \u --noclear tty1 linux
+root         874  0.0  0.2 109796 21552 ?        Ssl  Jun04   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root        1120  0.0  0.1  17288 11244 ?        Ss   Jun04   0:00 sshd: voronkovav [priv]
+root        1122  0.0  0.1  17284 11140 ?        Ss   Jun04   0:00 sshd: voronkovav [priv]
+voronko+    1125  0.0  0.1  17180 10060 ?        Ss   Jun04   0:00 /lib/systemd/systemd --user
+voronko+    1126  0.0  0.0 169540  3980 ?        S    Jun04   0:00 (sd-pam)
+voronko+    1325  0.0  0.1  17420  8220 ?        S    Jun04   0:00 sshd: voronkovav@notty
+voronko+    1326  0.0  0.1  17540  8608 ?        S    Jun04   4:28 sshd: voronkovav@pts/0
+voronko+    1329  0.0  0.0   8872  5824 pts/0    Ss   Jun04   0:00 -bash
+voronko+    1332  0.0  0.0   7776  5424 ?        Ss   Jun04   0:00 /usr/lib/openssh/sftp-server
+root       44219  0.0  0.0      0     0 ?        I    Jun10   1:31 [kworker/0:2-cgroup_free]
+root       46860  0.0  0.0      0     0 ?        I    Jun10   0:45 [kworker/2:1-events]
+root       47695  0.0  0.0  11596  5856 pts/0    S+   Jun10   2:16 sudo su
+root       47696  0.0  0.0  11596   900 pts/1    Ss   Jun10   0:00 sudo su
+root       47697  0.0  0.0  10292  4540 pts/1    S    Jun10   0:00 su
+root       47698  0.0  0.0   7640  4476 pts/1    S    Jun10   0:00 bash
+root       50499  0.0  0.0  82704  4020 ?        Ssl  Jun11   0:08 /usr/sbin/irqbalance --foreground
+root       50500  0.0  0.2 295628 20516 ?        Ssl  Jun11   0:02 /usr/libexec/packagekitd
+syslog     50518  0.0  0.0 222404  5100 ?        Ssl  Jun11   0:01 /usr/sbin/rsyslogd -n -iNONE
+systemd+   50522  0.0  0.0  89364  6572 ?        Ssl  Jun11   0:01 /lib/systemd/systemd-timesyncd
+root       50524  0.0  0.1 239660  9000 ?        Ssl  Jun11   0:00 /usr/libexec/upowerd
+root       50527  0.0  0.3 223936 27252 ?        SLsl Jun11   0:40 /sbin/multipathd -d -s
+root       50530  0.0  0.1  15440  9520 ?        Ss   Jun11   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root       50534  0.0  0.0  55240  1680 ?        Ss   Jun11   0:00 nginx: master process /usr/sbin/nginx -g daemon on; master_process on;
+www-data   50537  0.0  0.0  55876  5772 ?        S    Jun11   0:00 nginx: worker process
+www-data   50538  0.0  0.0  55876  5772 ?        S    Jun11   0:00 nginx: worker process
+www-data   50539  0.0  0.0  55876  5772 ?        S    Jun11   0:00 nginx: worker process
+www-data   50540  0.0  0.0  55876  5772 ?        S    Jun11   0:00 nginx: worker process
+www-data   50541  0.0  0.0  55876  5772 ?        S    Jun11   0:00 nginx: worker process
+www-data   50542  0.0  0.0  55876  5772 ?        S    Jun11   0:00 nginx: worker process
+www-data   50544  0.0  0.0  55876  5772 ?        S    Jun11   0:00 nginx: worker process
+www-data   50545  0.0  0.0  55876  5772 ?        S    Jun11   0:00 nginx: worker process
+root       50556  0.0  0.2  39524 20912 ?        S<s  Jun11   0:02 /lib/systemd/systemd-journald
+root       50557  0.0  0.0 234512  7028 ?        Ssl  Jun11   0:00 /usr/libexec/polkitd --no-debug
+root       50558  0.0  0.1 392600 12904 ?        Ssl  Jun11   0:00 /usr/libexec/udisks2/udisksd
+root       50564  0.0  0.1 317972 12176 ?        Ssl  Jun11   0:00 /usr/sbin/ModemManager
+root       50582  0.0  0.0  25652  6572 ?        Ss   Jun11   0:01 /lib/systemd/systemd-udevd
+postgres   50594  0.0  0.4 354800 35576 ?        Ss   Jun11   0:05 /usr/lib/postgresql/14/bin/postgres -D /var/lib/postgresql/14/main -c config_file=/etc/postgresql/14/main/postgresql.conf
+systemd+   50598  0.0  0.0  16132  6528 ?        Ss   Jun11   0:02 /lib/systemd/systemd-networkd
+postgres   50600  0.0  0.0  72916  6944 ?        Ss   Jun11   0:00 postgres: lab_sql_06: logger 
+systemd+   50605  0.0  0.1  26340 13636 ?        Ss   Jun11   0:01 /lib/systemd/systemd-resolved
+postgres   50608  0.0  0.1 354904 11220 ?        Ss   Jun11   0:00 postgres: lab_sql_06: checkpointer 
+postgres   50609  0.0  0.1 354800  9836 ?        Ss   Jun11   0:02 postgres: lab_sql_06: background writer 
+postgres   50610  0.0  0.2 354800 16372 ?        Ss   Jun11   0:02 postgres: lab_sql_06: walwriter 
+postgres   50611  0.0  0.1 355336  9776 ?        Ss   Jun11   0:04 postgres: lab_sql_06: autovacuum launcher 
+postgres   50612  0.0  0.0  73152  6988 ?        Ss   Jun11   0:02 postgres: lab_sql_06: stats collector 
+postgres   50613  0.0  0.0 355232  8036 ?        Ss   Jun11   0:00 postgres: lab_sql_06: logical replication launcher 
+root       50670  0.1  0.0  10660  4416 pts/1    T    Jun11   3:44 top
+root       51860  0.0  0.0      0     0 ?        I    Jun11   0:18 [kworker/6:1-events]
+root       54531  0.0  0.0      0     0 ?        I    Jun12   0:14 [kworker/3:1-mm_percpu_wq]
+root       54701  0.0  0.0      0     0 ?        I    Jun12   0:02 [kworker/7:1-events]
+root       56359  0.0  0.0      0     0 ?        I    Jun12   0:11 [kworker/1:1-events]
+root       56475  0.0  0.0      0     0 ?        I    Jun12   0:00 [kworker/0:0]
+root       57097  0.0  0.0      0     0 ?        I    02:12   0:00 [kworker/6:0-events]
+root       57461  0.0  0.0      0     0 ?        I    04:12   0:00 [kworker/1:2-events]
+root       57945  0.0  0.0      0     0 ?        I    05:56   0:00 [kworker/3:0]
+root       58549  0.0  0.0      0     0 ?        I    07:36   0:00 [kworker/2:2-events]
+root       58552  0.0  0.0      0     0 ?        I    07:36   0:12 [kworker/4:0-cgwb_release]
+root       59056  0.0  0.0      0     0 ?        I    10:39   0:00 [kworker/7:0-events]
+root       59429  0.0  0.0      0     0 ?        I    12:41   0:00 [kworker/5:0-events]
+root       59657  0.0  0.0      0     0 ?        I    14:09   0:02 [kworker/u16:0-events_unbound]
+root       59751  0.0  0.0      0     0 ?        I    14:44   0:01 [kworker/u16:4-events_power_efficient]
+root       59907  0.0  0.0      0     0 ?        I    15:02   0:00 [kworker/5:2-mm_percpu_wq]
+root       59988  0.0  0.0      0     0 ?        I    15:05   0:00 [kworker/4:2-events]
+root       60044  0.0  0.0      0     0 ?        I    15:25   0:00 [kworker/u16:1-events_power_efficient]
+root       60127  0.0  0.0      0     0 ?        I    15:32   0:00 [kworker/0:1-events]
+root       60129  0.0  0.0      0     0 ?        I    15:32   0:00 [kworker/u16:2-flush-8:0]
+root       60130  0.0  0.0  10340  3792 pts/1    R+   15:33   0:00 ps -aux

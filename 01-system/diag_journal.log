@@ -1,0 +1,17 @@
+2026-05-24T20:34:04+0300 synergy-ubuntu-pm02 kernel: [drm:vmw_host_printf [vmwgfx]] *ERROR* Failed to send host log message.
+2026-05-24T20:36:39+0300 synergy-ubuntu-pm02 systemd-networkd-wait-online[723]: Timeout occurred while waiting for network connectivity.
+2026-05-24T20:36:39+0300 synergy-ubuntu-pm02 systemd[1]: Failed to start Wait for Network to be Configured.
+2026-05-24T20:49:06+0300 synergy-ubuntu-pm02 sudo[1363]: pam_unix(sudo:auth): conversation failed
+2026-05-24T20:49:06+0300 synergy-ubuntu-pm02 sudo[1363]: pam_unix(sudo:auth): auth could not identify password for [voronkovav]
+2026-05-24T20:49:24+0300 synergy-ubuntu-pm02 sudo[1905]: pam_unix(sudo:auth): conversation failed
+2026-05-24T20:49:24+0300 synergy-ubuntu-pm02 sudo[1905]: pam_unix(sudo:auth): auth could not identify password for [voronkovav]
+2026-05-24T20:49:24+0300 synergy-ubuntu-pm02 sudo[1905]: voronkovav : a password is required ; PWD=/home/voronkovav ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-satjhdybmrbrwkggnyotfgyqzqkilohz ; /usr/bin/python3'
+2026-05-24T20:51:39+0300 synergy-ubuntu-pm02 sudo[2671]: pam_unix(sudo:auth): conversation failed
+2026-05-24T20:51:39+0300 synergy-ubuntu-pm02 sudo[2671]: pam_unix(sudo:auth): auth could not identify password for [voronkovav]
+2026-05-24T20:51:39+0300 synergy-ubuntu-pm02 sudo[2671]: voronkovav : a password is required ; PWD=/home/voronkovav ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-lecchtdaptkzmjavuakjolhftmvlzicb ; /usr/bin/python3'
+2026-05-24T20:53:34+0300 synergy-ubuntu-pm02 sudo[3304]: pam_unix(sudo:auth): conversation failed
+2026-05-24T20:53:34+0300 synergy-ubuntu-pm02 sudo[3304]: pam_unix(sudo:auth): auth could not identify password for [voronkovav]
+2026-05-24T20:53:34+0300 synergy-ubuntu-pm02 sudo[3304]: voronkovav : a password is required ; TTY=pts/0 ; PWD=/home/voronkovav ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS && /usr/bin/python3 - <<EOF#012print("hello from python")#012EOF'
+2026-05-24T20:57:00+0300 synergy-ubuntu-pm02 sudo[4297]: pam_unix(sudo:auth): conversation failed
+2026-05-24T20:57:00+0300 synergy-ubuntu-pm02 sudo[4297]: pam_unix(sudo:auth): auth could not identify password for [voronkovav]
+2026-05-24T20:57:00+0300 synergy-ubuntu-pm02 sudo[4297]: voronkovav : a password is required ; PWD=/home/voronkovav ; USER=root ; COMMAND=/bin/sh -c 'echo BECOME-SUCCESS-xftzjtqszqrpofqokctmotjufgxhtbzv ; /usr/bin/python3'

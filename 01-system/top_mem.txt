@@ -1,0 +1,10 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         749  0.2  0.4 1622248 37476 ?       Ssl  20:37   0:09 /usr/lib/snapd/snapd
+postgres   16405  0.0  0.3 218428 30892 ?        Ss   21:16   0:00 /usr/lib/postgresql/14/bin/postgres -D /var/lib/postgresql/14/main -c config_file=/etc/postgresql/14/main/postgresql.conf
+root         492  0.0  0.3 289460 27240 ?        SLsl 20:35   0:02 /sbin/multipathd -d -s
+root         450  0.1  0.2  64844 21656 ?        S<s  20:35   0:04 /lib/systemd/systemd-journald
+root         787  0.0  0.2 109792 21528 ?        Ssl  20:37   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root        6298  0.0  0.2 295628 20696 ?        Ssl  21:02   0:00 /usr/libexec/packagekitd
+root         744  0.0  0.2  32728 19352 ?        Ss   20:37   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+node_ex+   35660  0.0  0.2 1241440 18212 ?       Ssl  21:35   0:00 /usr/local/bin/node_exporter --collector.systemd --collector.processes --web.listen-address=:9100
+root           1  0.4  0.1 167752 13384 ?        Ss   20:35   0:21 /sbin/init

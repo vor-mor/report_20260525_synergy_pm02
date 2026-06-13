@@ -1,0 +1,33 @@
+H/W path          Device      Class       Description
+=====================================================
+                              system      VirtualBox
+/0                            bus         VirtualBox
+/0/0                          memory      128KiB BIOS
+/0/1                          memory      8GiB System memory
+/0/2                          processor   AMD Ryzen 9 5950X 16-Core Processor
+/0/100                        bridge      440FX - 82441FX PMC [Natoma]
+/0/100/1                      bridge      82371SB PIIX3 ISA [Natoma/Triton II]
+/0/100/1/0                    input       PnP device PNP0303
+/0/100/1/1                    input       PnP device PNP0f03
+/0/100/1.1        scsi0       storage     82371AB/EB/MB PIIX4 IDE
+/0/100/1.1/0.0.0  /dev/cdrom  disk        CD-ROM
+/0/100/2          /dev/fb0    display     SVGA II Adapter
+/0/100/4          input7      input       VirtualBox mouse integration
+/0/100/5          card0       multimedia  82801AA AC'97 Audio Controller
+/0/100/6                      bus         KeyLargo/Intrepid USB
+/0/100/6/1        usb2        bus         OHCI PCI host controller
+/0/100/6/1/1      input6      input       VirtualBox USB Tablet
+/0/100/7                      bridge      82371AB/EB/MB PIIX4 ACPI
+/0/100/b                      bus         82801FB/FBM/FR/FW/FRW (ICH6 Family) USB2 EHCI Controller
+/0/100/b/1        usb1        bus         EHCI Host Controller
+/0/100/d          scsi2       storage     82801HM/HEM (ICH8M/ICH8M-E) SATA Controller [AHCI mode]
+/0/100/d/0.0.0    /dev/sda    disk        53GB VBOX HARDDISK
+/0/100/d/0.0.0/1  /dev/sda1   volume      1023KiB BIOS Boot partition
+/0/100/d/0.0.0/2  /dev/sda2   volume      2GiB EXT4 volume
+/0/100/d/0.0.0/3  /dev/sda3   volume      48GiB EFI partition
+/0/100/11         enp0s17     network     82545EM Gigabit Ethernet Controller (Copper)
+/1                input0      input       Power Button
+/2                input1      input       Sleep Button
+/3                input2      input       AT Translated Set 2 keyboard
+/4                input4      input       Video Bus
+/5                input5      input       ImExPS/2 Generic Explorer Mouse

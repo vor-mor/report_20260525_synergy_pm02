@@ -1,0 +1,23 @@
+corpdata_06=# \dp
+                                       Access privileges
+ Schema |      Name      |   Type   |     Access privileges     | Column privileges | Policies
+--------+----------------+----------+---------------------------+-------------------+----------
+ public | books          | table    | postgres=arwdDxt/postgres+|                   |
+        |                |          | client01=ar/postgres     +|                   |
+        |                |          | client02=ar/postgres     +|                   |
+        |                |          | client03=r/postgres      +|                   |
+        |                |          | client04=rw/postgres     +|                   |
+        |                |          | client05=rd/postgres      |                   |
+ public | books_id_seq   | sequence | postgres=rwU/postgres    +|                   |
+        |                |          | client01=rU/postgres     +|                   |
+        |                |          | client02=rU/postgres      |                   |
+ public | clients        | table    | postgres=arwdDxt/postgres+|                   |
+        |                |          | client03=r/postgres      +|                   |
+        |                |          | client01=ar/postgres     +|                   |
+        |                |          | client02=ar/postgres     +|                   |
+        |                |          | client04=rw/postgres     +|                   |
+        |                |          | client05=rd/postgres      |                   |
+ public | clients_id_seq | sequence | postgres=rwU/postgres    +|                   |
+        |                |          | client01=rU/postgres     +|                   |
+        |                |          | client02=rU/postgres     +|                   |
+        |                |          | client04=rU/postgres      |                   |

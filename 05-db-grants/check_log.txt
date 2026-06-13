@@ -1,0 +1,155 @@
+=== Лог проверки прав (Tue May 26 11:02:22 PM MSK 2026) ===
+[2026-05-26 23:02:22] EXPECT=SUCCESS USER=client01 CMD=clients seed INSERT SQL=INSERT INTO clients (name, email, reg_date) VALUES
+('Иванов Иван Иванович', 'ivanov@library.local', CURRENT_DATE),
+('Петрова Анна Сергеевна', 'petrova@library.local', CURRENT_DATE),
+('Сидоров Олег Михайлович', 'sidorov@library.local', CURRENT_DATE),
+('Кузнецова Мария Павловна', 'kuznetsova@library.local', CURRENT_DATE),
+('Новиков Денис Андреевич', 'novikov@library.local', CURRENT_DATE);
+INSERT 0 5
+[2026-05-26 23:02:22] EXPECT=SUCCESS USER=client01 CMD=books seed INSERT SQL=INSERT INTO books (title, author, isbn, year, status) VALUES
+('Война и мир', 'Лев Толстой', '978-5-699-12014-7', 1869, 'available'),
+('Преступление и наказание', 'Фёдор Достоевский', '978-5-17-090630-4', 1866, 'available'),
+('Мастер и Маргарита', 'Михаил Булгаков', '978-5-17-118366-7', 1967, 'issued'),
+('Евгений Онегин', 'Александр Пушкин', '978-5-389-07425-3', 1833, 'available'),
+('Герой нашего времени', 'Михаил Лермонтов', '978-5-17-083925-1', 1840, 'available');
+INSERT 0 5
+[2026-05-26 23:02:22] EXPECT=SUCCESS USER=client01 CMD=clients SELECT SQL=SELECT * FROM clients LIMIT 3;
+ id |          name           |         email         |  reg_date  
+----+-------------------------+-----------------------+------------
+  1 | Иванов Иван Иванович    | ivanov@library.local  | 2026-05-26
+  2 | Петрова Анна Сергеевна  | petrova@library.local | 2026-05-26
+  3 | Сидоров Олег Михайлович | sidorov@library.local | 2026-05-26
+(3 rows)
+
+[2026-05-26 23:02:22] EXPECT=SUCCESS USER=client01 CMD=clients INSERT SQL=INSERT INTO clients (name, email, reg_date) VALUES ('Тест client01','client01_test@library.local',CURRENT_DATE);
+INSERT 0 1
+[2026-05-26 23:02:22] EXPECT=DENIED USER=client01 CMD=clients UPDATE forbidden SQL=UPDATE clients SET email='x1@library.local' WHERE email='ivanov@library.local';
+ERROR:  permission denied for table clients
+[2026-05-26 23:02:22] EXPECT=DENIED USER=client01 CMD=clients DELETE forbidden SQL=DELETE FROM clients WHERE email='novikov@library.local';
+ERROR:  permission denied for table clients
+[2026-05-26 23:02:22] EXPECT=SUCCESS USER=client01 CMD=books SELECT SQL=SELECT * FROM books LIMIT 3;
+ id |          title           |      author       |       isbn        | year |  status   
+----+--------------------------+-------------------+-------------------+------+-----------
+  1 | Война и мир              | Лев Толстой       | 978-5-699-12014-7 | 1869 | available
+  2 | Преступление и наказание | Фёдор Достоевский | 978-5-17-090630-4 | 1866 | available
+  3 | Мастер и Маргарита       | Михаил Булгаков   | 978-5-17-118366-7 | 1967 | issued
+(3 rows)
+
+[2026-05-26 23:02:22] EXPECT=SUCCESS USER=client01 CMD=books INSERT SQL=INSERT INTO books (title, author, isbn, year, status) VALUES ('Азбука','Лев Толстой','978-5-00-000001-1',1872,'available');
+INSERT 0 1
+[2026-05-26 23:02:22] EXPECT=DENIED USER=client01 CMD=books UPDATE forbidden SQL=UPDATE books SET status='lost' WHERE title='Война и мир';
+ERROR:  permission denied for table books
+[2026-05-26 23:02:23] EXPECT=DENIED USER=client01 CMD=books DELETE forbidden SQL=DELETE FROM books WHERE title='Герой нашего времени';
+ERROR:  permission denied for table books
+[2026-05-26 23:02:23] EXPECT=SUCCESS USER=client02 CMD=clients SELECT SQL=SELECT * FROM clients LIMIT 3;
+ id |          name           |         email         |  reg_date  
+----+-------------------------+-----------------------+------------
+  1 | Иванов Иван Иванович    | ivanov@library.local  | 2026-05-26
+  2 | Петрова Анна Сергеевна  | petrova@library.local | 2026-05-26
+  3 | Сидоров Олег Михайлович | sidorov@library.local | 2026-05-26
+(3 rows)
+
+[2026-05-26 23:02:23] EXPECT=SUCCESS USER=client02 CMD=clients INSERT SQL=INSERT INTO clients (name, email, reg_date) VALUES ('Тест client02','client02_test@library.local',CURRENT_DATE);
+INSERT 0 1
+[2026-05-26 23:02:23] EXPECT=DENIED USER=client02 CMD=clients UPDATE forbidden SQL=UPDATE clients SET email='x2@library.local' WHERE email='petrova@library.local';
+ERROR:  permission denied for table clients
+[2026-05-26 23:02:23] EXPECT=DENIED USER=client02 CMD=clients DELETE forbidden SQL=DELETE FROM clients WHERE email='sidorov@library.local';
+ERROR:  permission denied for table clients
+[2026-05-26 23:02:23] EXPECT=SUCCESS USER=client02 CMD=books SELECT SQL=SELECT * FROM books LIMIT 3;
+ id |          title           |      author       |       isbn        | year |  status   
+----+--------------------------+-------------------+-------------------+------+-----------
+  1 | Война и мир              | Лев Толстой       | 978-5-699-12014-7 | 1869 | available
+  2 | Преступление и наказание | Фёдор Достоевский | 978-5-17-090630-4 | 1866 | available
+  3 | Мастер и Маргарита       | Михаил Булгаков   | 978-5-17-118366-7 | 1967 | issued
+(3 rows)
+
+[2026-05-26 23:02:23] EXPECT=SUCCESS USER=client02 CMD=books INSERT SQL=INSERT INTO books (title, author, isbn, year, status) VALUES ('Дубровский','Александр Пушкин','978-5-00-000002-8',1841,'available');
+INSERT 0 1
+[2026-05-26 23:02:23] EXPECT=DENIED USER=client02 CMD=books UPDATE forbidden SQL=UPDATE books SET status='lost' WHERE title='Преступление и наказание';
+ERROR:  permission denied for table books
+[2026-05-26 23:02:23] EXPECT=DENIED USER=client02 CMD=books DELETE forbidden SQL=DELETE FROM books WHERE title='Мастер и Маргарита';
+ERROR:  permission denied for table books
+[2026-05-26 23:02:23] EXPECT=SUCCESS USER=client03 CMD=clients SELECT SQL=SELECT * FROM clients LIMIT 3;
+ id |          name           |         email         |  reg_date  
+----+-------------------------+-----------------------+------------
+  1 | Иванов Иван Иванович    | ivanov@library.local  | 2026-05-26
+  2 | Петрова Анна Сергеевна  | petrova@library.local | 2026-05-26
+  3 | Сидоров Олег Михайлович | sidorov@library.local | 2026-05-26
+(3 rows)
+
+[2026-05-26 23:02:23] EXPECT=DENIED USER=client03 CMD=clients INSERT forbidden SQL=INSERT INTO clients (name, email, reg_date) VALUES ('Тест client03','client03_test@library.local',CURRENT_DATE);
+ERROR:  permission denied for table clients
+[2026-05-26 23:02:24] EXPECT=DENIED USER=client03 CMD=clients UPDATE forbidden SQL=UPDATE clients SET email='x3@library.local' WHERE email='kuznetsova@library.local';
+ERROR:  permission denied for table clients
+[2026-05-26 23:02:24] EXPECT=DENIED USER=client03 CMD=clients DELETE forbidden SQL=DELETE FROM clients WHERE email='novikov@library.local';
+ERROR:  permission denied for table clients
+[2026-05-26 23:02:24] EXPECT=SUCCESS USER=client03 CMD=books SELECT SQL=SELECT * FROM books LIMIT 3;
+ id |          title           |      author       |       isbn        | year |  status   
+----+--------------------------+-------------------+-------------------+------+-----------
+  1 | Война и мир              | Лев Толстой       | 978-5-699-12014-7 | 1869 | available
+  2 | Преступление и наказание | Фёдор Достоевский | 978-5-17-090630-4 | 1866 | available
+  3 | Мастер и Маргарита       | Михаил Булгаков   | 978-5-17-118366-7 | 1967 | issued
+(3 rows)
+
+[2026-05-26 23:02:24] EXPECT=DENIED USER=client03 CMD=books INSERT forbidden SQL=INSERT INTO books (title, author, isbn, year, status) VALUES ('Идиот','Фёдор Достоевский','978-5-00-000003-5',1869,'available');
+ERROR:  permission denied for table books
+[2026-05-26 23:02:24] EXPECT=DENIED USER=client03 CMD=books UPDATE forbidden SQL=UPDATE books SET status='lost' WHERE title='Евгений Онегин';
+ERROR:  permission denied for table books
+[2026-05-26 23:02:24] EXPECT=DENIED USER=client03 CMD=books DELETE forbidden SQL=DELETE FROM books WHERE title='Война и мир';
+ERROR:  permission denied for table books
+[2026-05-26 23:02:24] EXPECT=SUCCESS USER=client04 CMD=clients SELECT SQL=SELECT * FROM clients LIMIT 3;
+ id |          name           |         email         |  reg_date  
+----+-------------------------+-----------------------+------------
+  1 | Иванов Иван Иванович    | ivanov@library.local  | 2026-05-26
+  2 | Петрова Анна Сергеевна  | petrova@library.local | 2026-05-26
+  3 | Сидоров Олег Михайлович | sidorov@library.local | 2026-05-26
+(3 rows)
+
+[2026-05-26 23:02:24] EXPECT=DENIED USER=client04 CMD=clients INSERT forbidden SQL=INSERT INTO clients (name, email, reg_date) VALUES ('Тест client04','client04_test@library.local',CURRENT_DATE);
+ERROR:  permission denied for table clients
+[2026-05-26 23:02:24] EXPECT=SUCCESS USER=client04 CMD=clients UPDATE SQL=UPDATE clients SET email='updated_client04@library.local' WHERE email='ivanov@library.local';
+UPDATE 1
+[2026-05-26 23:02:24] EXPECT=DENIED USER=client04 CMD=clients DELETE forbidden SQL=DELETE FROM clients WHERE email='petrova@library.local';
+ERROR:  permission denied for table clients
+[2026-05-26 23:02:24] EXPECT=SUCCESS USER=client04 CMD=books SELECT SQL=SELECT * FROM books LIMIT 3;
+ id |          title           |      author       |       isbn        | year |  status   
+----+--------------------------+-------------------+-------------------+------+-----------
+  1 | Война и мир              | Лев Толстой       | 978-5-699-12014-7 | 1869 | available
+  2 | Преступление и наказание | Фёдор Достоевский | 978-5-17-090630-4 | 1866 | available
+  3 | Мастер и Маргарита       | Михаил Булгаков   | 978-5-17-118366-7 | 1967 | issued
+(3 rows)
+
+[2026-05-26 23:02:25] EXPECT=DENIED USER=client04 CMD=books INSERT forbidden SQL=INSERT INTO books (title, author, isbn, year, status) VALUES ('Обломов','Иван Гончаров','978-5-00-000004-2',1859,'available');
+ERROR:  permission denied for table books
+[2026-05-26 23:02:25] EXPECT=SUCCESS USER=client04 CMD=books UPDATE SQL=UPDATE books SET status='reserved' WHERE title='Война и мир';
+UPDATE 1
+[2026-05-26 23:02:25] EXPECT=DENIED USER=client04 CMD=books DELETE forbidden SQL=DELETE FROM books WHERE title='Преступление и наказание';
+ERROR:  permission denied for table books
+[2026-05-26 23:02:25] EXPECT=SUCCESS USER=client05 CMD=clients SELECT SQL=SELECT * FROM clients LIMIT 3;
+ id |           name           |          email           |  reg_date  
+----+--------------------------+--------------------------+------------
+  2 | Петрова Анна Сергеевна   | petrova@library.local    | 2026-05-26
+  3 | Сидоров Олег Михайлович  | sidorov@library.local    | 2026-05-26
+  4 | Кузнецова Мария Павловна | kuznetsova@library.local | 2026-05-26
+(3 rows)
+
+[2026-05-26 23:02:25] EXPECT=DENIED USER=client05 CMD=clients INSERT forbidden SQL=INSERT INTO clients (name, email, reg_date) VALUES ('Тест client05','client05_test@library.local',CURRENT_DATE);
+ERROR:  permission denied for table clients
+[2026-05-26 23:02:25] EXPECT=DENIED USER=client05 CMD=clients UPDATE forbidden SQL=UPDATE clients SET email='updated_client05@library.local' WHERE email='sidorov@library.local';
+ERROR:  permission denied for table clients
+[2026-05-26 23:02:25] EXPECT=SUCCESS USER=client05 CMD=clients DELETE SQL=DELETE FROM clients WHERE email='novikov@library.local';
+DELETE 1
+[2026-05-26 23:02:25] EXPECT=SUCCESS USER=client05 CMD=books SELECT SQL=SELECT * FROM books LIMIT 3;
+ id |          title           |      author       |       isbn        | year |  status   
+----+--------------------------+-------------------+-------------------+------+-----------
+  2 | Преступление и наказание | Фёдор Достоевский | 978-5-17-090630-4 | 1866 | available
+  3 | Мастер и Маргарита       | Михаил Булгаков   | 978-5-17-118366-7 | 1967 | issued
+  4 | Евгений Онегин           | Александр Пушкин  | 978-5-389-07425-3 | 1833 | available
+(3 rows)
+
+[2026-05-26 23:02:25] EXPECT=DENIED USER=client05 CMD=books INSERT forbidden SQL=INSERT INTO books (title, author, isbn, year, status) VALUES ('Отцы и дети','Иван Тургенев','978-5-00-000005-9',1862,'available');
+ERROR:  permission denied for table books
+[2026-05-26 23:02:25] EXPECT=DENIED USER=client05 CMD=books UPDATE forbidden SQL=UPDATE books SET status='archived' WHERE title='Мастер и Маргарита';
+ERROR:  permission denied for table books
+[2026-05-26 23:02:25] EXPECT=SUCCESS USER=client05 CMD=books DELETE SQL=DELETE FROM books WHERE title='Герой нашего времени';
+DELETE 1

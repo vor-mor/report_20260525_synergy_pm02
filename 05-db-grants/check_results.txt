@@ -1,0 +1,57 @@
+=== Проверка прав пользователей (Tue May 26 11:02:22 PM MSK 2026) ===
+Подготовка тестовых данных через client01...
+  [client01] clients seed INSERT: OK
+  [client01] books seed INSERT: OK
+Тестовые данные добавлены.
+
+=== Проверка client01 (должно быть: SELECT, INSERT) ===
+  [client01] clients SELECT: OK
+  [client01] clients INSERT: OK
+  [client01] clients UPDATE forbidden: DENIED_OK
+  [client01] clients DELETE forbidden: DENIED_OK
+  [client01] books SELECT: OK
+  [client01] books INSERT: OK
+  [client01] books UPDATE forbidden: DENIED_OK
+  [client01] books DELETE forbidden: DENIED_OK
+
+=== Проверка client02 (должно быть: SELECT, INSERT) ===
+  [client02] clients SELECT: OK
+  [client02] clients INSERT: OK
+  [client02] clients UPDATE forbidden: DENIED_OK
+  [client02] clients DELETE forbidden: DENIED_OK
+  [client02] books SELECT: OK
+  [client02] books INSERT: OK
+  [client02] books UPDATE forbidden: DENIED_OK
+  [client02] books DELETE forbidden: DENIED_OK
+
+=== Проверка client03 (должно быть: SELECT) ===
+  [client03] clients SELECT: OK
+  [client03] clients INSERT forbidden: DENIED_OK
+  [client03] clients UPDATE forbidden: DENIED_OK
+  [client03] clients DELETE forbidden: DENIED_OK
+  [client03] books SELECT: OK
+  [client03] books INSERT forbidden: DENIED_OK
+  [client03] books UPDATE forbidden: DENIED_OK
+  [client03] books DELETE forbidden: DENIED_OK
+
+=== Проверка client04 (должно быть: SELECT, UPDATE) ===
+  [client04] clients SELECT: OK
+  [client04] clients INSERT forbidden: DENIED_OK
+  [client04] clients UPDATE: OK
+  [client04] clients DELETE forbidden: DENIED_OK
+  [client04] books SELECT: OK
+  [client04] books INSERT forbidden: DENIED_OK
+  [client04] books UPDATE: OK
+  [client04] books DELETE forbidden: DENIED_OK
+
+=== Проверка client05 (должно быть: SELECT, DELETE) ===
+  [client05] clients SELECT: OK
+  [client05] clients INSERT forbidden: DENIED_OK
+  [client05] clients UPDATE forbidden: DENIED_OK
+  [client05] clients DELETE: OK
+  [client05] books SELECT: OK
+  [client05] books INSERT forbidden: DENIED_OK
+  [client05] books UPDATE forbidden: DENIED_OK
+  [client05] books DELETE: OK
+
+Проверка завершена. Подробный лог: check_log.txt

@@ -1,0 +1,7 @@
+corpdata_06=# \dt
+          List of relations
+ Schema |  Name   | Type  |  Owner
+--------+---------+-------+----------
+ public | books   | table | postgres
+ public | clients | table | postgres
+(2 rows)

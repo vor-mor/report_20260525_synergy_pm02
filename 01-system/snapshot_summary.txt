@@ -1,0 +1,30 @@
+Snapshot: 2026-05-24T21:50:55+03:00
+Host:     synergy-ubuntu-pm02
+Uptime:   up 1 hour, 15 minutes
+
+=== CPU top processes ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+voronko+    3230  0.7  0.0   7372  3644 ?        Ss   20:53   0:25 bash -c while true; do sleep 1;head -v -n 8 /proc/meminfo; head -v -n 2 /proc/stat /proc/version /proc/uptime /proc/loadavg /proc/sys/fs/file-nr /proc/sys/kernel/hostname; tail -v -n 16 /proc/net/dev;echo '==> /proc/df <==';df -l;echo '==> /proc/who <==';who;echo '==> /proc/end <==';echo '##Moba##'; done
+voronko+    3228  0.6  0.1  17472  8792 ?        S    20:53   0:22 sshd: voronkovav@pts/0
+root       40609  0.6  0.0  14696  6348 ?        Ss   21:50   0:00 /lib/systemd/systemd-hostnamed
+root           1  0.4  0.1 167752 13384 ?        Ss   20:35   0:21 /sbin/init
+root          14  0.2  0.0      0     0 ?        I    20:35   0:11 [rcu_sched]
+root          28  0.2  0.0      0     0 ?        S    20:35   0:10 [ksoftirqd/2]
+root         749  0.2  0.4 1622248 37476 ?       Ssl  20:37   0:09 /usr/lib/snapd/snapd
+root       19221  0.2  0.0      0     0 ?        I    21:24   0:04 [kworker/4:0-events]
+root          22  0.1  0.0      0     0 ?        S    20:35   0:08 [ksoftirqd/1]
+
+=== RAM ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       275Mi       6.2Gi        15Mi       1.3Gi       7.2Gi
+Swap:          4.0Gi          0B       4.0Gi
+
+=== Listen ports ===
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                   
+LISTEN 0      244        127.0.0.1:5432      0.0.0.0:*    users:(("postgres",pid=16405,fd=5))      
+LISTEN 0      128        127.0.0.1:6010      0.0.0.0:*    users:(("sshd",pid=3228,fd=9))           
+LISTEN 0      128          0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=802,fd=3))            
+LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=724,fd=14))
+LISTEN 0      4096               *:9100            *:*    users:(("node_exporter",pid=35660,fd=3)) 
+LISTEN 0      128             [::]:22           [::]:*    users:(("sshd",pid=802,fd=4))            
+LISTEN 0      128            [::1]:6010         [::]:*    users:(("sshd",pid=3228,fd=7))           

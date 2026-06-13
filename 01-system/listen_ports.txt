@@ -1,0 +1,8 @@
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                   
+LISTEN 0      244        127.0.0.1:5432      0.0.0.0:*    users:(("postgres",pid=16405,fd=5))      
+LISTEN 0      128        127.0.0.1:6010      0.0.0.0:*    users:(("sshd",pid=3228,fd=9))           
+LISTEN 0      128          0.0.0.0:22        0.0.0.0:*    users:(("sshd",pid=802,fd=3))            
+LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*    users:(("systemd-resolve",pid=724,fd=14))
+LISTEN 0      4096               *:9100            *:*    users:(("node_exporter",pid=35660,fd=3)) 
+LISTEN 0      128             [::]:22           [::]:*    users:(("sshd",pid=802,fd=4))            
+LISTEN 0      128            [::1]:6010         [::]:*    users:(("sshd",pid=3228,fd=7))           
